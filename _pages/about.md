@@ -2,33 +2,33 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Ancient Historian | <a href='https://www.unh.edu/'>University of New Hampshire</a>. # Address. Contacts. Motto. Etc.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>319 Murkland Hall</p>
+    <p>15 Library Way</p>
+    <p>Durham, NH 03824</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false # includes a list of papers marked as "selected={true}"
+social: false # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am an ancient historian and Postdoctoral Associate at the University of New Hampshire. I received my DPhil (PhD) in Ancient History from the University of Oxford. My research concerns economic history and historical methodology, with a particular interest in living standards, inequality, and the challenges of reconstructing the economy of Classical Athens in the fourth century BC. 
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Beyond my historical research, I am interested in the value of the humanities in contemporary society and their potential to shape its future. I am the co-editor of  [_Humanities Forward: Opportunity, Innovation, Policy in the 21st Century_](https://www.liverpooluniversitypress.co.uk/doi/book/10.3828/9781805967446) (2026), a volume exploring these questions across the world. 
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+At UNH, I teach and develop programming for the [Responsible Governance and Sustainable Citizenship Project](https://cola.unh.edu/responsible-governance-sustainable-citizenship-project) (RGSCP), an initiative that promotes ethics, engaged citizenship, and the creation of sustainable institutions through dialogue with the past. My teaching interests lie particularly in civic and character education, exploring ancient practices of self-government, the enduring legacies of their democracies and republics, and what classical antiquity can contribute to our understanding of a good life for individuals and societies.
