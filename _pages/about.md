@@ -25,6 +25,24 @@ latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+
+<style>
+@media (min-width: 576px) {
+  .profile {
+    margin-inline-start: 28px;
+  }
+}
+
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.social .contact-icons {
+  font-size: 2.2rem;
+}
+</style>
 ---
 
 I am an ancient historian and Postdoctoral Associate at the University of New Hampshire. I received my DPhil (PhD) in Ancient History from the University of Oxford. My research concerns economic history and historical methodology, with a particular interest in living standards, inequality, and the challenges of reconstructing the economy of Classical Athens in the fourth century BC. 
