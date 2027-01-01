@@ -9,9 +9,9 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>319 Murkland Hall</p>
-    <p>15 Library Way</p>
-    <p>Durham, NH 03824</p>
+    319 Murkland Hall<br>
+    15 Library Way<br>
+    Durham, NH 03824<br>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
