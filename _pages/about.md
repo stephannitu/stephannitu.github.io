@@ -25,6 +25,8 @@ latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+
+---
 <style>
 @media (min-width: 576px) {
   .profile {
@@ -42,8 +44,6 @@ latest_posts:
   font-size: 2.2rem;
 }
 </style>
----
-
 I am an ancient historian and Postdoctoral Associate at the University of New Hampshire. I received my DPhil (PhD) in Ancient History from the University of Oxford. My research concerns economic history and historical methodology, with a particular interest in living standards, inequality, and the challenges of reconstructing the economy of Classical Athens in the fourth century BC. 
 
 Beyond my historical research, I am interested in the value of the humanities in contemporary society and their potential to shape its future. I am the co-editor of  [Humanities Forward: Opportunity, Innovation, Policy in the 21st Century](https://www.liverpooluniversitypress.co.uk/doi/book/10.3828/9781805967446) (2026), a volume exploring these questions across the world. 
